@@ -1,0 +1,17 @@
+{
+    "image1": {
+        "data": "hwQYABAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAD/AAAAAAAA8EX/AAAAAADwRf8AAAAAAPBEVQ8AAAAAAF9E9f///wAA8FX/iIiIDwDw/4+I+I/4AADwiIiI//gAAPCIiIj/+AAA8IiIiP/4AADwiIiI//gAAPCIiIj/+AAA/4iI+I/4AACPiIiIiA8A/4j4////AACPiP8AAAAA8P//DwAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA=",
+        "mimeType": "image/x-mkcd-f4",
+        "displayName": "mentir"
+    },
+    "image2": {
+        "data": "hwQYABAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAD/AAAAAAAA8EX/AAAAAADwRf8AAAAAAPBEVQ8AAAAAAF9E9f///wAA8FX/iIiIDwDw/4+IiIj4AADwiIj4//gAAPCIiPiP+AAA8IiI+I/4AADwiIj4j/gAAPCIiPj/+AAA/4iIiIj4AACPiIiIiA8A/4j4////AACPiP8AAAAA8P//DwAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA=",
+        "mimeType": "image/x-mkcd-f4",
+        "displayName": "mentir0"
+    },
+    "*": {
+        "mimeType": "image/x-mkcd-f4",
+        "dataEncoding": "base64",
+        "namespace": "myImages"
+    }
+}
